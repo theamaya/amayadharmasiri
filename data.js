@@ -189,6 +189,17 @@ const SITE_DATA = {
   // Newest first.
   experience: [
     {
+      img: "images/datologyai.svg",
+      imgAlt: "DatologyAI",
+      imgMode: "plain",
+      imgWidth: 150,
+      title: "DatologyAI, Redwood City, California",
+      lines: [
+        "Research Intern",
+        "May 2026 - August 2026"
+      ]
+    },
+    {
       img: "images/mbzuai.png",
       imgAlt: "MBZUAI",
       imgMode: "plain",
