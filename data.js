@@ -146,14 +146,6 @@ const SITE_DATA = {
         { label: "Code", url: "https://github.com/theamaya/Viewport-Aware-Dynamic-360-Video-Segment-Categorization" },
         { label: "Video", url: "https://youtu.be/M8ZGkTgw8HU" }
       ]
-    },
-    {
-      title: "Multimodal Late-Fusion for stereo Object Detection",
-      authors: ["Amaya Dharmasiri", "Ramith Hettiarachchi", "Isuru Dissanayake", "Sadeep Jayasumana"],
-      venue: "",
-      links: [
-        { label: "Technical Report", url: "https://drive.google.com/file/d/12a0EJ77g08s0aqQuEBTNvrq1y3Gxhk22/view?usp=sharing" }
-      ]
     }
   ],
 
@@ -229,7 +221,7 @@ const SITE_DATA = {
       title: "School of Computer Science, University of Sydney, Australia",
       lines: [
         "Visiting student researcher",
-        "October 2020 - April 2021 Supervisor: <a href=\"https://scholar.google.com/citations?user=V-YM7ecAAAAJ&hl=en\">Dr. Kanchana Thilakarathna.</a>"
+        "October 2020 - April 2021"
       ]
     }
   ],
