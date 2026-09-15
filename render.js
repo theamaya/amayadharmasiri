@@ -65,9 +65,9 @@ function renderResearch() {
           <td>
             <papertitle class="entry-title">${escapeHtml(entry.title)}</papertitle>
             <br>
-            <span class="entry-authors">${authorsHtml}</span>
+            ${authorsHtml}
             <br>
-            ${venueHtml ? `<span class="entry-venue">${venueHtml}</span><br>` : ""}
+            ${venueHtml ? `${venueHtml}<br>` : ""}
             <span class="entry-links">${linksHtml}</span>
           </td>
         </tr>
