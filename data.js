@@ -23,15 +23,14 @@ const SITE_DATA = {
 
     // Each string is one paragraph. (HTML ok, e.g. for links like <a href="...">Princeton Visual AI Lab</a>)
     bio: [
-      "I am a 3rd-year PhD student in the <a href=\"https://visualai.princeton.edu/\">Princeton Visual AI Lab</a>, advised by <a href=\"https://www.cs.princeton.edu/~olgarus/\">Dr. Olga Russakovsky</a>. My research interests lie at the intersection of Computer Vision and Machine Learning. I am broadly interested in building models, and understanding data that leads to robust, generalizable, and data-efficient representations across modalities.",
+      "I am a 4th-year PhD student in the <a href=\"https://visualai.princeton.edu/\">Princeton Visual AI Lab</a>, advised by <a href=\"https://www.cs.princeton.edu/~olgarus/\">Dr. Olga Russakovsky</a>. My research lies at the intersection of Computer Vision and Machine Learning. I am broadly interested in building models and understanding data that leads to robust, responsible, and data-efficient AI.",
       "Before joining Princeton, I was a research assistant at <a href=\"https://mbzuai.ac.ae/\">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</a>, advised by <a href=\"https://salman-h-khan.github.io/\">Dr. Salman H. Khan</a> (MBZUAI) and <a href=\"https://scholar.google.com/citations?user=qYLOPxoAAAAJ&hl=en\">Dr. Sadeep Jayasumana</a> (Google Research). I received my Bachelor's degree in Electronics and Telecommunications Engineering from the <a href=\"https://uom.lk/\">University of Moratuwa</a>, Sri Lanka, where I completed my undergraduate thesis on learning representations for 3D point clouds and semantic manipulation of 3D point cloud objects, advised by <a href=\"https://ranga.staff.uom.lk/\">Dr. Ranga Rodrigo</a> and <a href=\"https://scholar.google.com/citations?user=V-YM7ecAAAAJ&hl=en\">Dr. Kanchana Thilakarathna</a>."
     ],
 
-    interestsIntro: "I am excited about a range of problems at the intersections of Vision, Language, and Representation Learning, including:",
+    interestsIntro: "I am excited about a range of problems at the intersections of Vision, Language, and Responsible AI, including:",
     interests: [
-      "Distribution shift challenges of data accumulation in scaling up, and data selection in scaling down",
-      "Scaling vision-language models while mitigating shortcut learning and bias",
-      "Analysis of dataset-level and example-level mechanisms that lead to visual understanding and generalization",
+      "Challenges in data curation in scaling up AI models, and data selection in scaling down",
+      "Analysis of data-centric mechanisms that lead to visual understanding and generalization",
       "Understanding and mitigating social biases perpetuated by large vision and language models"
     ],
 
@@ -47,6 +46,30 @@ const SITE_DATA = {
 
   // Newest first. To add a new paper, copy one of these blocks and edit it.
   research: [
+    {
+      title: "CoMet: Context and Multiplicity Decomposition for Multimodal Uncertainty Estimation",
+      authors: ["Sanghyuk Chun", "William Yang", "Amaya Dharmasiri", "Olga Russakovsky"],
+      venue: "Arxiv Preprint",
+      links: [
+        { label: "Paper", url: "https://arxiv.org/pdf/2606.32012" }
+      ]
+    },
+    {
+      title: "Bias at the End of the Score",
+      authors: ["Salma Abdel Magid", "Grace Guo", "Esin Tureci", "Amaya Dharmasiri", "Vikram V. Ramaswamy", "Hanspeter Pfister", "Olga Russakovsky"],
+      venue: "CVPR 2026",
+      links: [
+        { label: "Paper", url: "https://arxiv.org/pdf/2604.13305" }
+      ]
+    },
+    {
+      title: "Presenting Large Language Models as Companions Affects What Mental Capacities People Attribute to Them",
+      authors: ["Allison Chen", "Sunnie S. Y. Kim", "Angel Franyutti", "Amaya Dharmasiri", "Kushin Mukherjee", "Olga Russakovsky", "Judith E. Fan"],
+      venue: "CHI 2026",
+      links: [
+        { label: "Paper", url: "https://dl.acm.org/doi/10.1145/3772318.3791049" }
+      ]
+    },
     {
       title: "The Impact of Coreset Selection on Spurious Correlations and Group Robustness",
       // Your own name in this list is automatically highlighted — just spell it exactly as in profile.name.

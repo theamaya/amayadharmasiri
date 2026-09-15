@@ -41,10 +41,25 @@ function renderProfile() {
     .join(" &nbsp/&nbsp ");
 }
 
+function renderLink(l) {
+  return `<a href="${escapeHtml(l.url)}"${l.newTab ? ' target="_blank"' : ""}>${escapeHtml(l.label)}</a>`;
+}
+
 function renderResearch() {
   const container = document.getElementById("research-list");
   container.innerHTML = SITE_DATA.research.map(entry => {
     const authorsHtml = entry.authors.map(highlightSelf).join(", ");
+
+    const allLinks = entry.links || [];
+    // The "Paper" link (if any) becomes the title's link instead of appearing in the links row.
+    const paperLink = allLinks.find(l => l.label.toLowerCase() === "paper");
+    // A "Project Page" link (if any) moves up next to the venue instead of the links row.
+    const projectLink = allLinks.find(l => l.label.toLowerCase() === "project page");
+    const remainingLinks = allLinks.filter(l => l !== paperLink && l !== projectLink);
+
+    const titleHtml = paperLink
+      ? `<a href="${escapeHtml(paperLink.url)}"${paperLink.newTab ? ' target="_blank"' : ""}>${escapeHtml(entry.title)}</a>`
+      : escapeHtml(entry.title);
 
     let venueHtml = "";
     if (entry.venueLinkText && entry.venueLinkUrl) {
@@ -54,21 +69,23 @@ function renderResearch() {
     } else if (entry.venue) {
       venueHtml = `<em>${escapeHtml(entry.venue)}</em>`;
     }
+    if (projectLink) {
+      const projectHtml = renderLink(projectLink);
+      venueHtml = venueHtml ? `${venueHtml} &nbsp/&nbsp ${projectHtml}` : projectHtml;
+    }
 
-    const linksHtml = (entry.links || [])
-      .map(l => `<a href="${escapeHtml(l.url)}"${l.newTab ? ' target="_blank"' : ""}>${escapeHtml(l.label)}</a>`)
-      .join("");
+    const linksHtml = remainingLinks.map(renderLink).join("");
 
     return `
       <table class="research-table"><tbody>
         <tr class="research-row">
           <td>
-            <papertitle class="entry-title">${escapeHtml(entry.title)}</papertitle>
+            <papertitle class="entry-title">${titleHtml}</papertitle>
             <br>
             ${authorsHtml}
             <br>
             ${venueHtml ? `${venueHtml}<br>` : ""}
-            <span class="entry-links">${linksHtml}</span>
+            ${linksHtml ? `<span class="entry-links">${linksHtml}</span>` : ""}
           </td>
         </tr>
       </tbody></table>`;
